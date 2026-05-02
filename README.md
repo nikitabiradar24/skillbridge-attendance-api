@@ -19,8 +19,8 @@ http://127.0.0.1:8000
 ### 1. Clone Repository
 
 ```bash
-git clone <your-repo-url>
-cd skillbridge-api
+git clone https://github.com/nikitabiradar24/skillbridge-attendance-api.git
+cd Task
 ```
 
 ### 2. Create Virtual Environment
