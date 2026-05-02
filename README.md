@@ -48,8 +48,6 @@ pip install "pydantic[email]"
 DATABASE_URL=your_neon_db_url
 SECRET_KEY=your_secret_key
 MONITORING_API_KEY=skillbridge123
-ACCESS_TOKEN_EXPIRE_HOURS=24
-MONITORING_TOKEN_EXPIRE_HOURS=1
 ```
 
 ### 6. Run Server
