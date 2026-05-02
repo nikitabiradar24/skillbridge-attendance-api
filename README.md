@@ -3,7 +3,7 @@
 ## 🚀 Live API
 
 **Base URL:**
-http://127.0.0.1:8000
+https://skillbridge-attendance-api-3.onrender.com
 
 ### Deployment Notes
 
